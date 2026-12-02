@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101c29" />
+  <meta name="description" content="Container Stack 3D — браузерная игра про контейнерный терминал." />
+  <title>Container Stack 3D</title>
+</head>
+<body>
+  <div id="app">
+    <div id="scene"></div>
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">PORT TERMINAL · SHIFT CHALLENGE</div>
+        <div class="brand">CONTAINER STACK <span>3D</span></div>
+      </div>
+      <div class="record">РЕКОРД <b id="best">0</b></div>
+    </header>
+
+    <section class="stats" aria-label="Игровая статистика">
+      <div class="stat"><small>Контейнеры</small><b id="score">0</b></div>
+      <div class="stat"><small>Высота</small><b id="height">0 м</b></div>
+      <div class="stat"><small>Точность</small><b id="accuracy">—</b></div>
+    </section>
+
+    <div class="crosshair" aria-hidden="true"><span></span></div>
+
+    <footer class="controls">
+      <div class="status" id="status">Терминал готов к работе</div>
+      <div class="button-row">
+        <button id="drop" class="action" disabled>↓ УСТАНОВИТЬ</button>
+        <button id="camera" class="secondary" title="Вернуть камеру" aria-label="Вернуть камеру">◉</button>
+        <button id="restart" class="secondary" title="Перезапустить" aria-label="Перезапустить">↻</button>
+      </div>
+      <div class="help">Нажми «УСТАНОВИТЬ» в нужный момент · Свайп — обзор терминала</div>
+    </footer>
+
+    <div id="overlay" class="overlay">
+      <div class="modal">
+        <div class="hero-icon">🏗️</div>
+        <div class="eyebrow">TERMINAL SIMULATOR</div>
+        <h1 id="modal-title">Твой терминал ждёт</h1>
+        <p id="modal-copy">Управляй краном и устанавливай контейнеры друг на друга. Чем точнее установка, тем выше штабель. Физика решит, устоит ли конструкция.</p>
+        <button id="start" class="action wide">НАЧАТЬ СМЕНУ</button>
+        <div class="modal-note">Лучше всего работает в горизонтальном или вертикальном режиме на современных браузерах.</div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast" role="status"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
